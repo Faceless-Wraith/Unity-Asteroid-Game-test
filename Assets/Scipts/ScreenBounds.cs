@@ -10,7 +10,7 @@ public class ScreenBounds : MonoBehaviour
 
     private void FixedUpdate()
     {
-        float sizeBuffer = transform.lossyScale.x + 0.45f;
+        float sizeBuffer = transform.localScale.x + 0.5f;
         Vector3 topRightCorner = Camera.main.ViewportToWorldPoint(new Vector3(1, 1, 0));
         Vector3 bottomLeftCorner = Camera.main.ViewportToWorldPoint(new Vector3(0, 0, 0));
 
@@ -23,7 +23,7 @@ public class ScreenBounds : MonoBehaviour
             moveObject = true;
         }
 
-        if (newPosition.x < (bottomLeftCorner.x - sizeBuffer))
+        else if (newPosition.x < (bottomLeftCorner.x - sizeBuffer))
         {
             newPosition.x = topRightCorner.x + sizeBuffer;
             moveObject = true;
@@ -35,7 +35,7 @@ public class ScreenBounds : MonoBehaviour
             moveObject = true;
         }
 
-        if (newPosition.y < (bottomLeftCorner.y - sizeBuffer))
+        else if (newPosition.y < (bottomLeftCorner.y - sizeBuffer))
         {
             newPosition.y = topRightCorner.y + sizeBuffer;
             moveObject = true;
