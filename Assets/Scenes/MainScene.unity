@@ -4384,6 +4384,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5946969973996821986}
   - component: {fileID: 5946969973996822012}
+  - component: {fileID: 5946969973996822014}
   m_Layer: 0
   m_Name: Fire
   m_TagString: Untagged
@@ -4451,6 +4452,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &5946969973996822014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5946969973996821987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8d753813e7943b45a01a2ae7385c81e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FadeSprite
+  sprite: {fileID: 5946969973996822012}
+  fadeSpeed: 5
+  autoOff: 1
 --- !u!1 &5946969974031810104
 GameObject:
   m_ObjectHideFlags: 0
@@ -4570,6 +4586,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5946969974589823502}
   - component: {fileID: 5946969974589823497}
+  - component: {fileID: 5946969974589823503}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -4594,6 +4611,35 @@ Transform:
   - {fileID: 5946969973895679891}
   m_Father: {fileID: 724226777}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5946969974589823503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5946969974589823500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1724d44fc5481274599d3c3f7b59e86f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  moveForce: 5
+  turnForce: 3
+  OnThrust:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 5946969973996822014}
+        m_TargetAssemblyTypeName: FadeSprite, Assembly-CSharp
+        m_MethodName: SetTransparcenyTarget
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!212 &7737510623136593068
 SpriteRenderer:
   serializedVersion: 3
