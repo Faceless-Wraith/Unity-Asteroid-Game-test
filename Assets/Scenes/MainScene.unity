@@ -1100,6 +1100,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1514473335}
   - component: {fileID: 1514473336}
+  - component: {fileID: 1514473337}
   m_Layer: 0
   m_Name: Game Manager
   m_TagString: Untagged
@@ -1172,6 +1173,18 @@ MonoBehaviour:
     y: 0
     width: 1
     height: 1
+--- !u!114 &1514473337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1514473334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0fe2d6473374b74a86e71e2f233f27d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &1598806468
 GameObject:
   m_ObjectHideFlags: 0
@@ -3900,6 +3913,7 @@ GameObject:
   - component: {fileID: 1256794418009769980}
   - component: {fileID: 1256794418009769856}
   - component: {fileID: 1256794418009769983}
+  - component: {fileID: 1256794418009769984}
   m_Layer: 0
   m_Name: Asteroid_01
   m_TagString: Untagged
@@ -3979,6 +3993,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d63cb9d98131b354ea2f15d9a27d5972, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenBounds
+--- !u!114 &1256794418009769984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1256794418009769981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fabb7da75870e945ba64fb204650504, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!212 &1901813817424666641
 SpriteRenderer:
   serializedVersion: 3
@@ -4149,6 +4175,7 @@ GameObject:
   - component: {fileID: 3579586416744495172}
   - component: {fileID: 3579586416744495160}
   - component: {fileID: 3579586416744495175}
+  - component: {fileID: 3579586416744495176}
   m_Layer: 0
   m_Name: Asteroid_02
   m_TagString: Untagged
@@ -4228,6 +4255,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d63cb9d98131b354ea2f15d9a27d5972, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenBounds
+--- !u!114 &3579586416744495176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3579586416744495173}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fabb7da75870e945ba64fb204650504, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &5946969973895679888
 GameObject:
   m_ObjectHideFlags: 0
@@ -4715,6 +4754,7 @@ GameObject:
   - component: {fileID: 7737510623136593070}
   - component: {fileID: 7737510623136593106}
   - component: {fileID: 7737510623136593108}
+  - component: {fileID: 7737510623136593109}
   m_Layer: 0
   m_Name: Asteroid_03
   m_TagString: Untagged
@@ -4805,6 +4845,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d63cb9d98131b354ea2f15d9a27d5972, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenBounds
+--- !u!114 &7737510623136593109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7737510623136593071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fabb7da75870e945ba64fb204650504, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!4 &8463829624774344567
 Transform:
   m_ObjectHideFlags: 0
